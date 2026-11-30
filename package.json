@@ -1,0 +1,9 @@
+{
+  "name": "pvo-qa-suite",
+  "version": "1.0.0",
+  "description": "Suite de QA para el análisis de calidad de Plaza Vea Online (ISO/IEC 25010)",
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\"",
+    "test:cov": "node --test --experimental-test-coverage \"test/**/*.test.js\""
+  }
+}
